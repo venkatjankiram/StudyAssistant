@@ -11,9 +11,6 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.Scanner;
 
-/**
- * A simple console-based assignment tracker.
- */
 public class Main {
     private static final String DATA_FILE = "assignments.csv";
     private static ArrayList<Assignment> assignments = new ArrayList<Assignment>();

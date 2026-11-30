@@ -1,8 +1,5 @@
 import java.time.LocalDate;
 
-/**
- * Represents one assignment in the Study Assistant.
- */
 public class Assignment {
     private String name;
     private String course;
