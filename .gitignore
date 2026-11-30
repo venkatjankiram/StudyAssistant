@@ -1,0 +1,7 @@
+*.class
+out/
+build/
+.DS_Store
+.idea/
+*.iml
+assignments.csv

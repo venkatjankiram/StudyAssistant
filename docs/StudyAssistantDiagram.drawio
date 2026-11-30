@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Study Assistant System Diagram" id="study-assistant">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="start" value="START&#xa;Main.main()" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="430" y="30" width="220" height="60" as="geometry"/></mxCell>
+        <mxCell id="load" value="Load assignments&#xa;from assignments.csv" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="430" y="130" width="220" height="70" as="geometry"/></mxCell>
+        <mxCell id="menu" value="Display menu&#xa;Add / View / Complete / Exit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="430" y="245" width="220" height="70" as="geometry"/></mxCell>
+        <mxCell id="choice" value="User choice" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1"><mxGeometry x="470" y="360" width="140" height="90" as="geometry"/></mxCell>
+        <mxCell id="add" value="Add assignment&#xa;Read name, course, date, weekly?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="40" y="510" width="240" height="80" as="geometry"/></mxCell>
+        <mxCell id="view" value="View assignments&#xa;Sort by due date" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="330" y="510" width="240" height="80" as="geometry"/></mxCell>
+        <mxCell id="complete" value="Complete assignment&#xa;If weekly, create next occurrence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="620" y="510" width="240" height="80" as="geometry"/></mxCell>
+        <mxCell id="save" value="Save assignments&#xa;Write list to assignments.csv" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="330" y="660" width="240" height="75" as="geometry"/></mxCell>
+        <mxCell id="exit" value="EXIT" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="430" y="780" width="220" height="55" as="geometry"/></mxCell>
+        <mxCell id="assign" value="Assignment objects&#xa;ArrayList&lt;Assignment&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="890" y="510" width="170" height="90" as="geometry"/></mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="start" target="load"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="load" target="menu"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="menu" target="choice"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="Add" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="choice" target="add"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="View" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="choice" target="view"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="Complete" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="choice" target="complete"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" value="Create/update" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="add" target="assign"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" value="Read/sort" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="assign" target="view"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" value="Update status" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="complete" target="assign"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="view" target="save"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="complete" target="save"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="add" target="save"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" value="Exit" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="save" target="exit"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" value="Save/load" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="save" target="load"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="note" value="Main.java controls the menu and workflow.&#xa;Assignment.java stores one assignment's data.&#xa;The ArrayList holds assignments while the program runs." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1"><mxGeometry x="40" y="680" width="250" height="100" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
